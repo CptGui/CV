@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curriculum Vitae - Yohan Vigneux-Deschênes</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <header id="header">
+        <h1>Yohan Vigneux-Deschênes</h1>
+        <p class="contact-info">
+            Résidence principale: 253, Ave du Grand-Calumet, Gatineau (Québec) J9J 1L4<br>
+            Téléphone: 819 360-5353<br>
+            Email: yohanvigneux2003@gmail.com<br>
+            Permis de conduire classe 5 (probatoire) valide<br>
+            Disponibilités: tous les jours<br>
+            Langues parlées et écrites: français, anglais
+        </p>
+        <div class="actions">
+            <button id="download-pdf">Télécharger en PDF</button>
+            <button onclick="window.print()">Imprimer</button>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#qualites">Qualités et aptitudes</a></li>
+            <li><a href="#formation">Formation scolaire</a></li>
+            <li><a href="#experience">Expérience de travail</a></li>
+            <li><a href="#realisations">Réalisations</a></li>
+            <li><a href="#formation-complementaire">Formation complémentaire</a></li>
+            <li><a href="#interets">Intérêts et loisirs</a></li>
+        </ul>
+    </nav>
+
+    <main id="content">
+        <section id="qualites">
+            <h2>Qualités et aptitudes</h2>
+            <ul>
+                <li>Responsable et autonome</li>
+                <li>Ponctuel</li>
+                <li>Leadership</li>
+                <li>Facilité dans les relations interpersonnelles</li>
+                <li>Bonnes connaissances en informatique</li>
+                <li>Créatif</li>
+                <li>Organisé</li>
+            </ul>
+        </section>
+
+        <section id="formation">
+            <h2>Formation scolaire</h2>
+            <p><strong>Sept 2021-2025</strong><br>École Nationale d'Aérotechnique, Saint-Hubert (Québec)<br>Programme de Technique de l'avionique (DEC - Technique)</p>
+            <p><strong>Sept 2020-2021</strong><br>Une année en Science de la Nature au collégiale<br>Cégep de l'Outaouais campus Gabriel-Roy, Gatineau (Québec)
+            <p><strong>Sept 2015 - Juin 2020</strong><br>DES - Diplôme d'étude secondaire<br>École secondaire Grande-Rivière, Gatineau (Québec)<br>Programme d'étude en concentration musique</p>
+        </section>
+
+        <section id="experience">
+            <h2>Expérience de travail</h2>
+            <p><strong>Grand Orchestre Grande-Rivière (Gatineau)</strong><br>Sept 2018 - Mars 2020<br>Gérant de scène: Gère le montage de la scène pour l'Orchestre et gérer une petite équipe.</p>
+            <p><strong>Élections fédérales - Élection Canada</strong><br>Octobre 2019<br>Travail aux pôles électorales Secteur Hull-Aylmer, Gatineau (Québec)<br>Travail de scrutateur le jour de l'élection.</p>
+            <p><strong>Ambassadeur Unibuddy pour l'École Nationale d'Aérotechnique</strong><br>Février 2022- Décembre 2023 (Fin du programme)<br>Répondre aux questions et satisfaire les demandes des nouveaux élèves admis pour les sessions futures.</p>
+            <p><strong>Participation en tant que bénévole à l'évènement Vin de Prestige de la fondation du cégép Édouard-Montpetit</strong><br>9 juin 2022</p>
+            <p><strong>Participation au projet de remise à neuf de deux GPU (Ground Power Unit/ Groupe Électrogène au Sol) pour le Musée de L'Aérospatiale du Québec.</strong><br>Septembre 2022- Mai 2025</p>
+            <p><strong>Tutorat à l'École National d'Aérotechnique pour la session Automne 2024</strong></p>
+        </section>
+
+        <section id="realisations">
+            <h2>Réalisations</h2>
+            <p><strong>Harmonie de l'École secondaire Grande-Rivière</strong><br>2015-2020</p>
+            <ul>
+                <li>Note d'Or au festivale Kiwanis d'Ottawa</li>
+                <li>Note d'Or au CBC Music Fest d'Ottawa - Trophée Henry-Morgan</li>
+                <li>Note d'Or et première position au Festivale des Harmonies du Québec à Sherbrooke en D concentration</li>
+            </ul>
+            <p><strong>Nageur de compétitions niveau provincial</strong><br>2012-2018<br>Club Natation Gatineau, Gatineau (Québec)</p>
+            <ul>
+                <li>Entrainements intensifs 6 jours semaine</li>
+                <li>Participe aux activités pour amasser des fonds pour le club</li>
+                <li>Participe aux championnats provinciaux</li>
+                <li>Chronométreur aux compétitions interclub et collégial (Bénévolat)</li>
+                <li>Participation aux Jeux du Québec en 2016</li>
+            </ul>
+        </section>
+
+        <section id="formation-complementaire">
+            <h2>Formation complémentaire</h2>
+            <ul>
+                <li>Formation Photoshop de base</li>
+                <li>Formation en informatique à distance: Python3 (Base)</li>
+                <li>Cybersécurité ("Penetration testing, OWASP")</li>
+                <li>Support Informatique</li>
+                <li>Formation de base en gestion de personnel offert lors de l'emploie en tant que gérant de scène.</li>
+                <li>Prix de rendement académique au primaire (Prix du commissaire)</li>
+                <li>Gagnant du prix meilleure amélioration aux nominations du gala de Natation Gatineau</li>
+                <li>Trois fois meilleurs rendement académique en science (Secondaire 4-5)</li>
+                <li>Prix tromboniste Orchestre de Jazz au gala méritasse École Secondaire Grande-Rivière</li>
+            </ul>
+        </section>
+
+        <section id="interets">
+            <h2>Intérêts et loisirs</h2>
+            <ul>
+                <li>L'aviation</li>
+                <li>La météorologie et la climatologie</li>
+                <li>Écouter et jouer de la musique</li>
+                <li>L'électronique et l'électricité</li>
+                <li>La lecture</li>
+                <li>Sport extérieur</li>
+                <li>Les sciences</li>
+                <li>Pilote sur simulateur (Maison) - 2900 heures</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Yohan Vigneux-Deschênes</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
